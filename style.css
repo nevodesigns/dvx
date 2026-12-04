@@ -113,6 +113,16 @@ h2.dark { color: var(--ink); }
 .people b { display: block; font-size: 18px; margin-bottom: 6px; }
 .people span { color: var(--body); font-size: 15px; }
 
+/* code */
+.code { background: var(--night); color: #fff; }
+.repos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 10px; }
+.repo { display: flex; flex-direction: column; gap: 10px; text-decoration: none; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.1); border-radius: var(--radius); padding: 26px; transition: transform .2s, border-color .2s; }
+.repo:hover { transform: translateY(-3px); border-color: var(--amber); }
+.rname { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: var(--amber); }
+.rdesc { color: var(--light); }
+.rtag { color: #8f98aa; font-size: 13px; margin-top: auto; }
+@media (max-width: 900px) { .repos { grid-template-columns: 1fr; } }
+
 /* close */
 .close { color: #fff; background: var(--ink); overflow: hidden; padding: 150px 0; }
 .close .bg { opacity: .4; }
